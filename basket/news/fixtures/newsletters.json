@@ -1,0 +1,122 @@
+[
+  {
+    "fields": {
+      "active": true,
+      "description": "Get how-tos, advice and news to make your Firefox experience work best for you.",
+      "firefox_confirm": true,
+      "indent": false,
+      "is_mofo": false,
+      "is_waitlist": false,
+      "languages": "de,en,es,fr,id,pt,ru,pl,zh-TW",
+      "order": 1,
+      "private": false,
+      "requires_double_optin": true,
+      "show": true,
+      "slug": "mozilla-and-you",
+      "title": "Firefox News",
+      "vendor_id": "MOZILLA_AND_YOU"
+    },
+    "model": "news.newsletter",
+    "pk": 1
+  },
+  {
+    "fields": {
+      "active": true,
+      "description": "Regular updates to keep you informed and active in our fight for a better internet.",
+      "firefox_confirm": false,
+      "indent": false,
+      "is_mofo": true,
+      "is_waitlist": false,
+      "languages": "de,en,es,fr,id,pt,ru,pl,zh-TW",
+      "order": 2,
+      "private": false,
+      "requires_double_optin": true,
+      "show": true,
+      "slug": "mozilla-foundation",
+      "title": "Mozilla News",
+      "vendor_id": "MOZILLA_FOUNDATION"
+    },
+    "model": "news.newsletter",
+    "pk": 2
+  },
+  {
+    "fields": {
+      "active": true,
+      "description": "Special announcements about Mozilla's annual, hands-on festival dedicated to forging the future of the open Web.",
+      "firefox_confirm": false,
+      "indent": true,
+      "is_mofo": true,
+      "is_waitlist": false,
+      "languages": "en",
+      "order": 3,
+      "private": false,
+      "requires_double_optin": true,
+      "show": true,
+      "slug": "mozilla-festival",
+      "title": "Mozilla Festival",
+      "vendor_id": "MOZILLA_FESTIVAL"
+    },
+    "model": "news.newsletter",
+    "pk": 3
+  },
+  {
+    "fields": {
+      "active": true,
+      "description": "Keep up with our annual compilation of research and stories on the issues of privacy & security, openness, digital inclusion, decentralization, and web literacy.",
+      "firefox_confirm": false,
+      "indent": true,
+      "is_mofo": true,
+      "is_waitlist": false,
+      "languages": "en,de,es,fr",
+      "order": 4,
+      "private": false,
+      "requires_double_optin": true,
+      "show": true,
+      "slug": "internet-health-report",
+      "title": "Internet Health Report",
+      "vendor_id": "INTERNET_HEALTH_REPORT"
+    },
+    "model": "news.newsletter",
+    "pk": 4
+  },
+  {
+    "fields": {
+      "active": true,
+      "description": "Stay informed about our open-source voice database to help make voice recognition open to everyone.",
+      "firefox_confirm": false,
+      "indent": true,
+      "is_mofo": true,
+      "is_waitlist": false,
+      "languages": "en",
+      "order": 5,
+      "private": false,
+      "requires_double_optin": true,
+      "show": true,
+      "slug": "common-voice",
+      "title": "Common Voice",
+      "vendor_id": "COMMON_VOICE"
+    },
+    "model": "news.newsletter",
+    "pk": 5
+  },
+  {
+    "fields": {
+      "active": true,
+      "description": "Mozilla VPN Waitlist",
+      "firefox_confirm": false,
+      "indent": false,
+      "is_mofo": false,
+      "is_waitlist": true,
+      "languages": "en,de,fr",
+      "order": 9,
+      "private": false,
+      "requires_double_optin": false,
+      "show": false,
+      "slug": "guardian-vpn-waitlist",
+      "title": "Mozilla VPN Waitlist",
+      "vendor_id": "GUARDIAN_VPN_WAITLIST"
+    },
+    "model": "news.newsletter",
+    "pk": 9
+  }
+]

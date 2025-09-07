@@ -1,0 +1,3 @@
+DEBUG=False
+DATABASE_URL=sqlite:///basket.db
+SECRET_KEY=sssssssssshhhhhhhhhhh
