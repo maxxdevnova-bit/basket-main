@@ -8,4 +8,4 @@ pytest==8.4.0
 requests-mock==1.12.1
 ruff==0.11.12
 uv==0.7.11
-watchfiles==1.0.5  # required for `granian --reload`
+watchfiles==1.1.0  # required for `granian --reload`
