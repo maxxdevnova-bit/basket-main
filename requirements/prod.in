@@ -13,7 +13,7 @@ django-watchman==1.3.0
 django==5.2.2
 email-validator==2.2.0
 everett==3.4.0
-granian==2.3.2
+granian==2.5.5
 hiredis==3.2.1
 ipaddress==1.0.23
 legacy-cgi==2.6.3  # To satisfy pinning requirement: pyfxa -> hawkauthlib ->  webob -> legacy-cgi
